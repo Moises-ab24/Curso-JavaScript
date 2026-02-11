@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        // ARRAYS
+        /* var colection = [];
+
+        colection[0] = 7;
+        colection[1] = 'hola mundo';
+        colection[2] = 22;
+        colection[3] = 'este es el indice 3 elemento 4';
+        colection[4] = 500;
+
+        colection.push('computer');
+        colection.unshift('este valor ahora esta de primero');
+        colection.pop(); //elimina el ultimo valor
+        colection.shift(); //elimina el primer valor
+
+        for(i of colection){
+            document.write(i+'<br>');
+        } */
+
+        // ARROW FUNCTION
+        /* const flecha = () => {
+            document.write('este alert es de la función flecha');
+            document.write('esto es un documento write');
+        }
+        flecha(); */
+
+        /* const flecha2 = () => 2;
+        document.write(flecha2()); */
+
+        // JSON OBJECTS
+
+        const obj = {
+            nombre: [
+                { tamaño: 1.4, peso: 70, educacion: 'universitaria' },
+                { tamaño: 1, peso: 30, educacion: 'escuela' }
+            ],
+            edad: 30,
+            ciudad: 'new york'
+        };
+
+        const obj2 = '{ "nombre": "johana", "edad": 17, "peso": 60 }';
+
+        const obj3 = JSON.parse(obj2);
+
+        // document.write(obj.nombre[0].peso);
+        document.write(obj3.edad);
+
+    </script>
+
+</body>
+
+</html>

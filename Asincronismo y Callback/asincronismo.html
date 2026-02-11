@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>Document</title>
+</head>
+<body>
+    <table class="table table-bordered">
+        <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Estado</th>
+                <th>Especie</th>
+                <th>Genero</th>
+            </tr>
+        </thead>
+        <tbody class="cuerpo-tabla">
+
+        </tbody>
+    </table>
+    <script>
+        const pruebaAsincrona = async () => {
+            let resultado = await fetch('https://rickandmortyapi.com/api/character');
+            let respuesta = await resultado.json();
+            let results = respuesta.results;
+            let cuerpoTabla = document.querySelector('.cuerpo-tabla');
+
+            Object.keys(results).forEach((key) => {
+                let fila = document.createElement('tr');
+
+                let nombre = document.createElement('td');
+                nombre.innerText = results[key].name;
+                let estado = document.createElement('td');
+                estado.innerText = results[key].status;
+                let especie = document.createElement('td');
+                especie.innerText = results[key].species;
+                let genero = document.createElement('td');
+                genero.innerText = results[key].gender;
+
+                fila.appendChild(nombre);
+                fila.appendChild(estado);
+                fila.appendChild(especie);
+                fila.appendChild(genero);
+
+                cuerpoTabla.appendChild(fila);
+            })
+        }
+
+        pruebaAsincrona();
+    </script>
+</body>
+</html>

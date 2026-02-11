@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1 {
+            color: red;
+            background-color: green;
+        }
+
+        .titulo1 {
+            color: blue;
+            background: transparent;
+        }
+    </style>
+</head>
+
+<body>
+    <h1 class="titulo1">titulo</h1>
+    <p>esto es un parrafo</p>
+    <h1>titulo2</h1>
+
+    <script>
+        document.write('hola mundo desde javascript');
+        console.log('hola mundo desde consola');
+        alert('hola mundo desde alert');
+        document.querySelector('.titulo1').innerHTML = 'cambie la frase del titulo a esta frase';
+        //window.print();
+
+        var miVariable = 3;
+        alert(miVariable)
+    </script>
+</body>
+
+</html>
